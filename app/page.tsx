@@ -8,6 +8,30 @@ export default function Home() {
       author: "Samuel",
       text: "Parabéns Lucas! Que seu dia seja tão incrível quanto as melhores cenas de Breaking Bad. Saúde e sucesso sempre!",
     },
+    {
+      author: "Jean",
+      text: "Eaaaaae meu parceiro da carburação, fumas e bebes, alcoolismo crônico feliz aniversario"
+    },
+    {
+      author: "Sunshine",
+      text: "Feliz aniversário Lucas, tudo de bom na sua vida, muita saúde, paz e sucesso.",
+    },
+    {
+      author: "Igor",
+      text: "Feliz aniversário, miguin. Você é um cara de muita resiliência e maturidade, parabéns por isso. Te desejo muita felicidade e sucesso na sua jornada ❣️",
+    },
+    {
+      author: "Raissa",
+      text: "",
+    },
+    {
+      author: "Nelson",
+      text: "Parabéns 👏🥳👏 meu parceiro Lucas, que Deus continue te abençoando ricamente nessa sua jornada e que essa data se repita por muitos anos vc é uma pessoa excepcional gostei muito de fazer uma amizade com vc e vamos marcar pra nx tomar umas geladas blz.... Tamos juntos"
+    },
+    {
+      author: "Lucas Gomes",
+      text: "Parabéns xará, te desejo muita paz, saúde e sucesso pra você. Feliz aniversário meu brother, tmj 🎂🥳🎊",
+    }
   ];
 
   return (
