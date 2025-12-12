@@ -22,7 +22,7 @@ export default function Home() {
     },
     {
       author: "Raissa",
-      text: "",
+      text: "Oii Lucas, parabéns pelo seu grande dia, te desejo todas as coisas boas que o mundo tem a oferecer e também muito sucesso. Que você seja imensamente feliz, sempre corajoso e alegre, felizz aniversário",
     },
     {
       author: "Nelson",
@@ -31,7 +31,7 @@ export default function Home() {
     {
       author: "Lucas Gomes",
       text: "Parabéns xará, te desejo muita paz, saúde e sucesso pra você. Feliz aniversário meu brother, tmj 🎂🥳🎊",
-    }
+    },
   ];
 
   return (
@@ -199,9 +199,6 @@ export default function Home() {
                 </span>
                 <span className="rounded-full bg-emerald-400/20 px-3 py-1">
                   #FiufiuLab
-                </span>
-                <span className="rounded-full bg-emerald-400/20 px-3 py-1">
-                  #TeamHeisenberg
                 </span>
               </div>
             </div>
